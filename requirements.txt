@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+nltk
+spacy [python -m spacy download en_core_web_sm]
+jupyter
